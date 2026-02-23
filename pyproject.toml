@@ -1,0 +1,22 @@
+[project]
+name = "document-language-converter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.10",
+    "unstructured",
+    "python-magic",
+    "python-pptx",
+    "langchain-community>=0.4.1",
+    "pypdf>=6.7.2",
+    "python-dotenv>=1.2.1",
+    "langchain-openai>=1.1.10",
+    "pydantic>=2.12.5",
+    "fpdf2>=2.8.1",
+    "uharfbuzz>=0.43.0",
+    "fastapi>=0.132.0",
+    "uvicorn>=0.41.0",
+    "python-multipart>=0.0.22",
+]
